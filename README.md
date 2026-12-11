@@ -62,7 +62,7 @@ No agent? Click **[Use this template](https://github.com/new?template_name=print
 ## Questions
 
 **Does it work outside the UK?**  
-Yes, after a text pass. The layout suits any shop, but the demo is a Leicester shop: prices in pounds, VAT, A-series paper sizes, a postcode and a UK phone number. Replace them, and relabel the size row if you print other formats, keeping seven items.
+Yes, after a text pass. The layout suits any shop, but the demo is a Leicester shop: prices in pounds, VAT, A-series paper sizes, a postcode and a UK phone number. Replace them, and relabel the size row if you print other formats, keeping seven items. With the Next.js version, ink colours and typefaces from DESIGN.md are available as a [design system in Tailwind CSS](https://8b.com/templates/tailwind-design-system/) through tokens.css and the theme file.
 
 **Does this version need GSAP, Lenis or any other library?**  
 No. The scroll scenes are CSS scroll-driven animations with a short inline script; visitors see the same page from 27 KB of code gzipped against 72 KB. In Firefox today and with reduced motion it shows the finished layout, with no smooth wheel: the poster wall at full size, the panels flat and every check ticked. The tabs still switch.
@@ -78,6 +78,15 @@ This is the light build: the same look and scroll behaviour, with no animation l
 
 - Replace what is marked `data-8b-placeholder` (social preview image, favicon, email, phone, form) and the invented demo facts; [AGENTS.md](AGENTS.md) lists them.
 - The form sends nothing yet: connect it to Formspree or Netlify Forms, or remove it.
+
+## Next.js version
+
+The same page as a Next.js 16 project (React 19, TypeScript, Tailwind CSS v4 set up, static export) is in [`nextjs/`](nextjs/), with its own README.md and AGENTS.md:
+
+```bash
+npx degit 8bsite/print-shop-website-template/nextjs my-site
+cd my-site && npm install && npm run dev
+```
 
 ## Tech
 
